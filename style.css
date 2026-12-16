@@ -204,4 +204,10 @@ body.is-loading{overflow:hidden}
 .social-placeholder{color:#75817d}
 @media(max-width:900px){.quote-content{grid-template-columns:1fr}.quote-cta{width:min(100%,320px)}}
 @media(max-width:640px){.project-placeholder{min-height:300px;padding:21px 18px}.project-placeholder-mark{width:165px;height:165px;right:-22px;top:19%;opacity:.8}.project-placeholder-mark::before{width:108px;height:108px}.project-placeholder-mark::after{width:56px;height:56px}.project-placeholder p{max-width:280px;font-size:12px}.quote-panel{margin-top:50px;padding:20px 17px 22px}.quote-label{font-size:7px}.quote-content{gap:23px;padding-top:22px}.quote-content h3{font-size:27px;line-height:1.02}.quote-content p{font-size:12px;line-height:1.75}.quote-cta{min-width:0;width:100%}.contact-email{align-items:flex-start;flex-direction:column;gap:10px}.social-row{gap:16px}.social-row a{width:calc(50% - 8px);font-size:8px}.social-row a svg{width:16px;height:16px}.social-placeholder{font-size:8px}}
+.touch-feedback{position:fixed;left:0;top:0;z-index:120;display:none;width:30px;height:30px;place-items:center;border:1.5px solid #68736e;border-radius:50%;background:#eaf0eea8;box-shadow:0 0 0 3px #d6ad3333;pointer-events:none;translate:-50% -50%;opacity:0}
+.touch-feedback span{display:block;width:11px;height:11px;border-radius:50%;background:#d6ad33;border:1px solid #9b7410;box-shadow:0 1px 4px #52615c55}
+.touch-feedback.show{animation:tap-marker .58s cubic-bezier(.2,.7,.2,1) both}
+@keyframes tap-marker{0%{opacity:0;scale:.4}18%{opacity:1;scale:1.02}65%{opacity:.92;scale:1.28}100%{opacity:0;scale:1.7}}
+@media(any-pointer:coarse){.touch-feedback.show{display:grid}}
+@media(prefers-reduced-motion:reduce){.touch-feedback.show{animation-duration:.28s}}
 
