@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf0ee">
+  <meta name="description" content="GlitchDev — studio créatif indépendant. Sites web, expériences 3D interactives et produits numériques qui sortent du cadre.">
+  <title>GlitchDev® — Digital, but different.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+  <div class="preloader" id="preloader" role="status" aria-label="Chargement de GlitchDev">
+    <div class="preloader-top"><span>STUDIO DIGITAL INDÉPENDANT</span><span>CASABLANCA · DAKAR</span></div>
+    <div class="preloader-center">
+      <p class="preloader-overline"><i></i> UN UNIVERS SE PRÉPARE</p>
+      <div class="preloader-word" aria-label="GlitchDev"><span>GLITCH</span><span class="preloader-code">&lt;/&gt;</span><span>DEV</span></div>
+      <div class="preloader-track"><i id="introProgress"></i></div>
+      <div class="preloader-caption"><span id="introCaption">DESIGN · CODE · MOUVEMENT</span><span id="introPercent">00</span></div>
+    </div>
+    <div class="preloader-bottom"><span>EXPÉRIENCES NUMÉRIQUES QUI SORTENT DU CADRE</span><button id="skipIntro" type="button">PASSER L’INTRO ↗</button></div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"><span>GLITCH</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="GlitchDev, accueil"><span class="brand-word">GLITCH<span class="brand-mark brand-mark-inline">&lt;/&gt;</span><span class="brand-light">DEV</span></span><sup>®</sup></a>
+    <nav class="nav" id="nav">
+      <a href="#studio">Studio</a><a href="#services">Expertises</a><a href="#work">Projets</a><a href="#contact">Contact <span class="arrow">↗</span></a>
+    </nav>
+    <a class="nav-cta" href="#contact"><span class="status-dot"></span> Disponible pour projets</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> STUDIO DIGITAL INDÉPENDANT <span class="eyebrow-loc">· CASABLANCA / DAKAR</span></p>
+        <h1 class="hero-name" aria-label="GlitchDev"><span class="hero-name-line">GLITCH<span class="hero-code">&lt;/&gt;</span></span><span class="hero-name-line hero-name-dev">DEV<span class="hero-period">.</span></span></h1>
+        <p class="hero-manifesto">LE DIGITAL, <span>MAIS DIFFÉRENT.</span></p>
+        <div class="hero-bottom">
+          <p class="hero-description">On transforme les idées ambitieuses en expériences numériques qu’on n’oublie pas. Sites web, 3D interactive, produits digitaux.</p>
+          <a href="#work" class="round-link" aria-label="Découvrir les projets"><span>↓</span></a>
+        </div>
+        <div class="hero-index"><span>01 — 04</span><span>CRÉATIVITÉ × TECHNOLOGIE</span></div>
+      </div>
+      <div class="scene-wrap" aria-label="Scène 3D interactive GlitchDev">
+        <div class="scene-label label-top"><span>GLITCH OBJECT / 001</span><span>WEBGL ACTIVE</span></div>
+        <div id="sceneFallback" class="scene-fallback" aria-hidden="true"><div class="fallback-ring"></div><div class="fallback-cube"></div><span class="code-mark">&lt;/&gt;</span></div>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="scene-crosshair">DRAG TO EXPLORE <span>↗</span></div>
+        <div class="floating-tag tag-a"><span class="tag-icon">✳</span><span>PIXEL<br>PERFECT</span></div>
+        <div class="floating-tag tag-b"><span class="tag-no">3D</span><span>BUILT FOR<br>THE BROWSER</span></div>
+        <div class="scene-label label-bottom"><span>33°35' N / 7°37' W</span><span>SCROLL TO ENTER ↓</span></div>
+      </div>
+      <div class="hero-side">INDEPENDENT BY NATURE — DIGITAL BY DESIGN</div>
+    </section>
+
+    <div class="ticker" aria-label="Nos domaines"><div class="ticker-track"><span>DESIGN THE UNEXPECTED</span><b>✳</b><span>BUILD THE IMPOSSIBLE</span><b>✳</b><span>MAKE IT INTERACTIVE</span><b>✳</b><span>DESIGN THE UNEXPECTED</span><b>✳</b><span>BUILD THE IMPOSSIBLE</span><b>✳</b><span>MAKE IT INTERACTIVE</span><b>✳</b></div></div>
+
+    <section class="studio section-pad" id="studio">
+      <div class="section-head"><p class="eyebrow"><span class="eyebrow-line"></span> 01 / LE STUDIO</p><span class="micro">PETITE ÉQUIPE. GRANDES IDÉES.</span></div>
+      <div class="studio-layout">
+        <h2>ON AIME LES<br>IDÉES QUI FONT<br><span class="lime">UN PEU DE BRUIT.</span></h2>
+        <div class="studio-text"><p class="big-copy">GlitchDev est un studio créatif à la croisée du design et du code.</p><p>On imagine des identités digitales singulières, des expériences 3D immersives et des outils web solides. Du premier croquis à la dernière ligne de code, chaque détail a une intention.</p><a class="text-link" href="#contact">Parlons de votre idée <span>↗</span></a></div>
+      </div>
+      <div class="studio-stats"><div><strong>03<span>+</span></strong><small>DISCIPLINES</small></div><div><strong>∞</strong><small>FAÇONS DE CRÉER</small></div><div><strong>100<span>%</span></strong><small>FAIT AVEC INTENTION</small></div><div class="stat-note">DES CONCEPTS FORTS.<br>UNE EXÉCUTION SANS COMPROMIS.</div></div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="section-head"><p class="eyebrow"><span class="eyebrow-line"></span> 02 / EXPERTISES</p><span class="micro">DE L’IDÉE AU PIXEL FINAL.</span></div>
+      <h2 class="section-title">CE QU’ON <span class="outline-word">FABRIQUE.</span></h2>
+      <div class="service-list">
+        <article class="service-row"><span class="service-number">01</span><div><h3>Expériences 3D</h3><p>Des univers web immersifs, interactifs et fluides, jusque dans votre navigateur.</p></div><span class="service-tools">THREE.JS · WEBGL · GSAP</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-number">02</span><div><h3>Design UI/UX</h3><p>Des interfaces intuitives, soignées et pensées autour de vos utilisateurs.</p></div><span class="service-tools">RECHERCHE · PROTOTYPAGE · UI</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-number">03</span><div><h3>Sites & produits web</h3><p>Des sites rapides et des applications sur mesure qui font avancer votre activité.</p></div><span class="service-tools">REACT · NEXT.JS · TYPESCRIPT</span><span class="service-arrow">↗</span></article>
+        <article class="service-row"><span class="service-number">04</span><div><h3>Identité digitale</h3><p>Une image cohérente et mémorable, du logo à votre présence en ligne.</p></div><span class="service-tools">DIRECTION ARTISTIQUE · BRANDING</span><span class="service-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-head"><p class="eyebrow"><span class="eyebrow-line"></span> 03 / SÉLECTION DE PROJETS</p><span class="micro">CONCEPTS · COLLABORATIONS · EXPÉRIMENTATIONS</span></div>
+      <div class="work-intro"><h2>DU CONCRET.<br><span class="lime">DU CARACTÈRE.</span></h2><p>Chaque projet est une occasion d’explorer une nouvelle façon de raconter une marque.</p></div>
+      <div class="project-grid">
+        <a class="project-card project-large" href="#contact"><div class="project-art art-portal"><div class="portal-ring p1"></div><div class="portal-ring p2"></div><div class="portal-core"><span class="portal-code">&lt;/&gt;</span></div><span class="art-stamp">WEBGL<br>EXPERIENCE</span></div><div class="project-meta"><div><h3>GLITCH / DIMENSION</h3><p>EXPÉRIENCE 3D · WEBGL</p></div><span>↗</span></div></a>
+        <a class="project-card" href="#contact"><div class="project-art art-commerce"><div class="commerce-window"><div class="cw-top"><i></i><i></i><i></i><span>FORM / STUDIO</span></div><div class="cw-type">LESS<br><em>BUT</em><br>BETTER.</div><div class="cw-circle"></div><span class="cw-shop">OBJET Nº 04 — 2026</span></div><span class="art-stamp">DIGITAL<br>COMMERCE</span></div><div class="project-meta"><div><h3>FORM / STUDIO</h3><p>BRAND IDENTITY · E-COMMERCE</p></div><span>↗</span></div></a>
+        <a class="project-card" href="#contact"><div class="project-art art-motion"><div class="motion-sun"></div><div class="motion-type">MOVE<br><span>WITH</span><br>INTENT<span class="lime">.</span></div><div class="motion-lines"></div><span class="art-stamp">MOTION<br>SYSTEM</span></div><div class="project-meta"><div><h3>OFF / SCRIPT</h3><p>ART DIRECTION · MOTION DESIGN</p></div><span>↗</span></div></a>
+      </div>
+      <p class="work-note">PROJETS DE DÉMONSTRATION — LES VÔTRES PEUVENT ÊTRE LES PROCHAINS.</p>
+    </section>
+
+    <section class="stack section-pad">
+      <div class="section-head"><p class="eyebrow"><span class="eyebrow-line"></span> 04 / BOÎTE À OUTILS</p><span class="micro">LE BON OUTIL POUR LA BONNE IDÉE.</span></div>
+      <div class="stack-layout"><h2>DES OUTILS<br>AU SERVICE<br><span class="lime">DE L’IDÉE.</span></h2><div class="stack-content"><p>On choisit les technologies selon le projet : expérience rapide, interface précise ou monde 3D à explorer.</p><div class="stack-tags"><span>Three.js</span><span>WebGL</span><span>Blender</span><span>GSAP</span><span>Lottie</span><span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Astro</span></div></div></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-top"><p class="eyebrow"><span class="eyebrow-line"></span> 05 / ON FAIT QUOI, MAINTENANT ?</p><span class="micro">VOTRE PROCHAIN PROJET COMMENCE ICI.</span></div>
+      <h2>ON FAIT<br><span class="outline-word">DU BRUIT ?</span></h2>
+      <div class="contact-bottom"><p>Vous avez une idée, une marque ou une envie de construire quelque chose de différent ? Notre boîte de réception est ouverte.</p><div class="contact-actions"><a class="contact-button" href="https://wa.me/212645382824" target="_blank" rel="noopener">WhatsApp · Maroc <span>↗</span></a><a class="contact-button" href="https://wa.me/221781714785" target="_blank" rel="noopener">WhatsApp · Sénégal <span>↗</span></a></div></div>
+      <div class="social-row"><span>RESTONS CONNECTÉS</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a><span class="social-note">Ajoutez vos profils Instagram et LinkedIn quand ils seront prêts.</span></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-word">GLITCH<span class="brand-mark brand-mark-inline">&lt;/&gt;</span><span class="brand-light">DEV</span></span><sup>®</sup></a><span>© 2026 GLITCHDEV STUDIO</span><a href="#home">RETOUR EN HAUT ↑</a><span>FAIT AVEC INTENTION ✳</span></footer>
+  <a class="back-to-top" href="#home" id="backToTop" aria-label="Retour en haut">↑</a>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
