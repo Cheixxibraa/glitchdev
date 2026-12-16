@@ -338,7 +338,7 @@ if (!reduceMotion && gsap && ScrollTrigger) {
 
 // A small custom pointer shaped like the GlitchDev code cursor mark.
 const customCursor = document.querySelector('#customCursor');
-const hasPrecisePointer = matchMedia('(any-pointer: fine), (pointer: fine)').matches || navigator.maxTouchPoints === 0;
+const hasPrecisePointer = matchMedia('(pointer: fine)').matches;
 if (customCursor && hasPrecisePointer) {
   const moveX = gsap?.quickTo(customCursor, 'x', { duration: .18, ease: 'power3' });
   const moveY = gsap?.quickTo(customCursor, 'y', { duration: .18, ease: 'power3' });
@@ -368,3 +368,18 @@ if (customCursor && hasPrecisePointer) {
   window.addEventListener('pointerup', () => customCursor.classList.remove('pressed'));
 }
 
+// Brief yellow tap marker for touch screens; desktop keeps the arrow cursor.
+const touchFeedback = document.querySelector('#touchFeedback');
+let touchFeedbackTimer;
+if (touchFeedback) {
+  window.addEventListener('pointerdown', (event) => {
+    if (event.pointerType !== 'touch') return;
+    touchFeedback.style.left = `${event.clientX}px`;
+    touchFeedback.style.top = `${event.clientY}px`;
+    touchFeedback.classList.remove('show');
+    void touchFeedback.offsetWidth;
+    touchFeedback.classList.add('show');
+    window.clearTimeout(touchFeedbackTimer);
+    touchFeedbackTimer = window.setTimeout(() => touchFeedback.classList.remove('show'), 620);
+  }, { passive: true });
+}
