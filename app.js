@@ -283,7 +283,7 @@ if (!reduceMotion && gsap && ScrollTrigger) {
     );
   });
 
-  document.querySelectorAll('.section-head, .studio-stats, .service-row, .project-card, .contact-actions, .social-row').forEach((element) => {
+  document.querySelectorAll('.section-head, .studio-stats, .service-row, .project-card, .project-placeholder, .contact-actions, .quote-panel, .contact-email, .social-row').forEach((element) => {
     gsap.fromTo(element, { y: 28, opacity: .4 }, {
       y: 0,
       opacity: 1,
@@ -311,7 +311,7 @@ if (!reduceMotion && gsap && ScrollTrigger) {
 } else if (!reduceMotion) {
   const readingBlocks = [
     ...splitTargets,
-    ...document.querySelectorAll('.section-head, .studio-stats, .service-row, .project-card, .contact-actions, .social-row')
+    ...document.querySelectorAll('.section-head, .studio-stats, .service-row, .project-card, .project-placeholder, .contact-actions, .quote-panel, .contact-email, .social-row')
   ];
   readingBlocks.forEach((element) => element.classList.add('reading-copy'));
   splitTargets.forEach((element) => {
@@ -336,11 +336,10 @@ if (!reduceMotion && gsap && ScrollTrigger) {
   updateScrollUI();
 }
 
-// A quiet custom pointer that turns into a label when it meets an interactive area.
+// A small custom pointer shaped like the GlitchDev code cursor mark.
 const customCursor = document.querySelector('#customCursor');
 const hasPrecisePointer = matchMedia('(any-pointer: fine), (pointer: fine)').matches || navigator.maxTouchPoints === 0;
 if (customCursor && hasPrecisePointer) {
-  const cursorLabel = customCursor.querySelector('span');
   const moveX = gsap?.quickTo(customCursor, 'x', { duration: .18, ease: 'power3' });
   const moveY = gsap?.quickTo(customCursor, 'y', { duration: .18, ease: 'power3' });
   document.body.classList.add('custom-cursor-active');
@@ -360,13 +359,12 @@ if (customCursor && hasPrecisePointer) {
   document.querySelectorAll('a, button, .scene-wrap, .service-row').forEach((element) => {
     element.addEventListener('pointerenter', () => {
       customCursor.classList.add('hovering');
-      cursorLabel.textContent = element.matches('.scene-wrap') ? 'EXPLORER' : element.matches('.service-row') ? 'DÉCOUVRIR' : 'OUVRIR';
     });
     element.addEventListener('pointerleave', () => {
       customCursor.classList.remove('hovering');
-      cursorLabel.textContent = 'GLITCH';
     });
   });
   window.addEventListener('pointerdown', () => customCursor.classList.add('pressed'));
   window.addEventListener('pointerup', () => customCursor.classList.remove('pressed'));
 }
+
